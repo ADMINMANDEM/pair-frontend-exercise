@@ -1,38 +1,103 @@
 .App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+  min-height: 100vh;
+  background-color: #1a1a1a;
+  color: #e0e0e0;
 }
 
 .App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+  background-color: #0066cc;
+  color: #ffffff;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.App-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.App-main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.controls {
+  margin-bottom: 1.5rem;
+}
+
+.loading-state,
+.error-state {
+  text-align: center;
+  padding: 2rem;
+  color: #e0e0e0;
+}
+
+.loading-state p,
+.error-state p {
+  margin: 0 0 1rem 0;
+  color: #e0e0e0;
+}
+
+.error-state {
+  background-color: #4a1f1f;
+  border: 1px solid #ef5350;
+  border-radius: 4px;
+  padding: 1.5rem;
+  color: #ffcdd2;
+}
+
+.error-state p {
+  margin-bottom: 1rem;
+}
+
+.retry-button {
+  padding: 0.5rem 1rem;
+  background-color: #0066cc;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.retry-button:hover {
+  background-color: #0052a3;
+}
+
+.retry-button:focus {
+  outline: 2px solid #4da6ff;
+  outline-offset: 2px;
+}
+
+.error-simulator {
+  margin-top: 1rem;
+}
+
+.error-simulator {
   display: flex;
   flex-direction: column;
+  gap: 0.5rem;
+}
+
+.error-simulator label {
+  display: flex;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 0.5rem;
+  cursor: pointer;
+  color: #e0e0e0;
 }
 
-.App-link {
-  color: #61dafb;
+.test-fetch-button {
+  padding: 0.5rem 1rem;
+  background-color: #666;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.875rem;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.test-fetch-button:hover {
+  background-color: #777;
 }

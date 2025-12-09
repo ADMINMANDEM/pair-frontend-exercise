@@ -1,0 +1,21 @@
+.sort-control {
+  margin-bottom: 1rem;
+}
+
+.sort-button {
+  padding: 0.5rem 1rem;
+  background-color: #0066cc;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.sort-button:hover {
+  background-color: #0052a3;
+}
+
+.sort-button:focus {
+  outline: 2px solid #4da6ff;
+  outline-offset: 2px;
+}
